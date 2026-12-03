@@ -211,7 +211,7 @@ export default function Page() {
                   to look at it. First conversation&apos;s on me.
                 </p>
                 <div className="mt-8 flex flex-col gap-6">
-                  {['(702) 686-2413', '(725) 306-0311', '(725) 329-2976', '(702) 897-2480'].map(
+                  {['(702) 686-2413', '(725) 306-0311'].map(
                     (phone) => {
                       const digits = '+1' + phone.replace(/\D/g, '')
                       return (
